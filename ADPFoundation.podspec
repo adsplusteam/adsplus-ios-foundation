@@ -10,4 +10,6 @@ Pod::Spec.new do |spec|
   spec.platform     = :ios, '13.0'
   spec.vendored_frameworks = 'ADPFoundation/ADPFoundation.xcframework'
   spec.frameworks   = 'Foundation', 'CoreData'
+  spec.pod_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
+  spec.user_target_xcconfig = { 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'x86_64' }
 end
